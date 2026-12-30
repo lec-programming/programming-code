@@ -122,7 +122,7 @@ Hello, world!
 | [01_sizeof](src/topic-04-types-arrays/01_sizeof/sizes.c) | 타입마다 몇 바이트인지 |
 | [02_int_range](src/topic-04-types-arrays/02_int_range/intRange.c) | `int`에 담을 수 있는 범위 |
 | [03_overflow](src/topic-04-types-arrays/03_overflow/overflow.c) | 범위를 넘으면 생기는 일. 고친 것은 [longLong.c](src/topic-04-types-arrays/03_overflow/longLong.c) |
-| [04_tenth](src/topic-04-types-arrays/04_tenth/tenth.c) | 0.1 + 0.2가 0.3과 같지 않은 까닭 |
+| [04_tenth](src/topic-04-types-arrays/04_tenth/tenth.c) | 0.1 + 0.2가 0.3과 같지 않은 까닭. 맞는 식과 틀리는 식은 [compareSums.c](src/topic-04-types-arrays/04_tenth/compareSums.c), 열 번 더하기는 [tenTimes.c](src/topic-04-types-arrays/04_tenth/tenTimes.c) |
 | [05_float](src/topic-04-types-arrays/05_float/floatDouble.c) | `float`과 `double`의 정확도 |
 | [06_close](src/topic-04-types-arrays/06_close/close.c) | 실수를 비교하는 방법 |
 | [07_char_code](src/topic-04-types-arrays/07_char_code/charCode.c) | 문자는 숫자로 저장된다 |
@@ -131,7 +131,7 @@ Hello, world!
 | [10_upper](src/topic-04-types-arrays/10_upper/upper.c) | 소문자를 대문자로 바꾸기 |
 | [11_mixed](src/topic-04-types-arrays/11_mixed/mixed.c) | 정수와 실수를 섞어 계산하기 |
 | [12_cast](src/topic-04-types-arrays/12_cast/castAverage.c) | `(double)`을 어디에 붙일까 |
-| [13_round](src/topic-04-types-arrays/13_round/roundOff.c) | 버림과 반올림 |
+| [13_round](src/topic-04-types-arrays/13_round/roundOff.c) | 버림과 반올림. 1.15달러가 114센트로 나오는 것은 [cents.c](src/topic-04-types-arrays/13_round/cents.c) |
 | [14_array](src/topic-04-types-arrays/14_array/scores.c) | 배열 만들기와 한 칸 꺼내기 |
 | [15_array_init](src/topic-04-types-arrays/15_array_init/initArray.c) | 배열의 첫 값 넣기 |
 | [16_traverse](src/topic-04-types-arrays/16_traverse/printAll.c) | 루프로 모든 칸 보기 |

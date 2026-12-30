@@ -66,6 +66,24 @@ Hello, world!
 | [03_variables](src/topic-01-intro/03_variables/variables.c) | 변수의 선언과 대입 |
 | [04_data_types](src/topic-01-intro/04_data_types/dataTypes.c) | 기본 데이터 타입 |
 
+### 주제 02. 입출력과 표현식
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_printf](src/topic-02-io-expressions/01_printf/printValues.c) | 글자 사이에 값 끼워 넣기 |
+| [02_format](src/topic-02-io-expressions/02_format/format.c) | 소수점 아래 자리 수와 너비 |
+| [03_escapes](src/topic-02-io-expressions/03_escapes/escapes.c) | 줄 바꿈, 탭, 큰따옴표 출력하기 |
+| [04_scanf](src/topic-02-io-expressions/04_scanf/readAge.c) | 정수 하나 입력받기 |
+| [05_scanf_types](src/topic-02-io-expressions/05_scanf_types/readTypes.c) | 여러 값과 실수 입력받기 |
+| [06_scanf_char](src/topic-02-io-expressions/06_scanf_char/readChar.c) | 엔터가 남아 생기는 문제. 고친 것은 [readCharFixed.c](src/topic-02-io-expressions/06_scanf_char/readCharFixed.c) |
+| [07_arithmetic](src/topic-02-io-expressions/07_arithmetic/arithmetic.c) | 산술 연산자 다섯 |
+| [08_division](src/topic-02-io-expressions/08_division/division.c) | 정수 나눗셈과 실수 나눗셈 |
+| [09_minutes](src/topic-02-io-expressions/09_minutes/minutes.c) | 몫과 나머지로 시간 바꾸기 |
+| [10_compound](src/topic-02-io-expressions/10_compound/compound.c) | `+=` 같은 대입 연산자 |
+| [11_increment](src/topic-02-io-expressions/11_increment/increment.c) | `++`와 `--` |
+| [12_precedence](src/topic-02-io-expressions/12_precedence/precedence.c) | 계산 순서와 괄호 |
+| [13_temperature](src/topic-02-io-expressions/13_temperature/temperature.c) | 섭씨를 화씨로 바꾸기 |
+
 ## 과제는 여기서 하지 않습니다
 
 과제는 [programming-env](https://github.com/lec-programming/programming-env)에서 **Use

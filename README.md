@@ -153,6 +153,30 @@ Hello, world!
 | [31_picture](src/topic-04-types-arrays/31_picture/picture.c) | 2차원 배열로 그림 그리기 |
 | [32_vote](src/topic-04-types-arrays/32_vote/vote.c) | 모두 모으기: 투표 결과를 막대그래프로 |
 
+### 주제 05. 함수
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_repeat](src/topic-05-functions/01_repeat/threeBars.c) | 같은 루프를 세 번 쓴 것. 함수로 바꾼 것은 [printBar.c](src/topic-05-functions/01_repeat/printBar.c) |
+| [02_not_called](src/topic-05-functions/02_not_called/notCalled.c) | 만들고 부르지 않은 함수 |
+| [03_square](src/topic-05-functions/03_square/square.c) | 값을 받아서 돌려주기 |
+| [04_call_in_expression](src/topic-05-functions/04_call_in_expression/sumOfSquares.c) | 식 안에서 부르기 |
+| [05_two_parameters](src/topic-05-functions/05_two_parameters/bmi.c) | 값을 둘 받기 |
+| [06_early_return](src/topic-05-functions/06_early_return/letterOf.c) | `return`에서 곧바로 돌아가기 |
+| [07_yes_or_no](src/topic-05-functions/07_yes_or_no/isPrime.c) | 예, 아니오로 답하는 함수. 틀린 것은 [isPrimeWrong.c](src/topic-05-functions/07_yes_or_no/isPrimeWrong.c) |
+| [08_print_or_return](src/topic-05-functions/08_print_or_return/printOrReturn.c) | 출력과 `return`의 차이 |
+| [09_prototype](src/topic-05-functions/09_prototype/toCelsius.c) | 선언을 먼저 쓰기 |
+| [10_copy](src/topic-05-functions/10_copy/copyValue.c) | 이름이 같은 변수, 값의 복사 |
+| [11_return_new](src/topic-05-functions/11_return_new/returnNew.c) | 돌려받은 값을 다시 넣기 |
+| [12_local](src/topic-05-functions/12_local/visit.c) | 부를 때마다 새로 만드는 지역 변수 |
+| [13_array_parameter](src/topic-05-functions/13_array_parameter/countPassed.c) | 배열과 칸 수를 넘기기 |
+| [14_two_classes](src/topic-05-functions/14_two_classes/twoClasses.c) | 크기가 다른 두 배열에 같은 함수 쓰기 |
+| [15_array_change](src/topic-05-functions/15_array_change/addBonus.c) | 함수에서 배열 바꾸기 |
+| [16_function_calls_function](src/topic-05-functions/16_function_calls_function/voteChart.c) | 함수가 함수를 부르기 |
+| [17_split](src/topic-05-functions/17_split/guessGame.c) | 숫자 맞히기를 함수로 나누기 |
+| [18_check](src/topic-05-functions/18_check/leapYear.c) | 답을 아는 값으로 확인하기. 고친 것은 [leapYearFixed.c](src/topic-05-functions/18_check/leapYearFixed.c) |
+| [19_mistakes](src/topic-05-functions/19_mistakes/callMistakes.c) | 자주 하는 실수 셋 |
+
 ## 과제는 여기서 하지 않습니다
 
 과제는 [programming-env](https://github.com/lec-programming/programming-env)에서 **Use

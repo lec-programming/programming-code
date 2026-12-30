@@ -242,6 +242,27 @@ Hello, world!
 | [14_battle](src/topic-08-structs/14_battle/battle.c) | 모두 모으기: 몬스터와 싸우기, 다시 |
 | [15_mistakes](src/topic-08-structs/15_mistakes/structMistakes.c) | 자주 하는 실수 셋 |
 
+### 주제 09. 동적 메모리와 연결 리스트
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_fixed](src/topic-09-dynamic-memory/01_fixed/fixed.c) | 칸 수를 미리 정하면 남거나 모자란다 |
+| [02_malloc](src/topic-09-dynamic-memory/02_malloc/oneNumber.c) | `int` 하나를 빌리고 돌려주기 |
+| [03_array](src/topic-09-dynamic-memory/03_array/scores.c) | 입력받은 수만큼 배열 빌리기 |
+| [04_null](src/topic-09-dynamic-memory/04_null/tooBig.c) | 빌리지 못하면 `NULL` |
+| [05_lifetime](src/topic-09-dynamic-memory/05_lifetime/makeNumber.c) | 함수가 끝나도 남는 메모리 |
+| [06_leak](src/topic-09-dynamic-memory/06_leak/leak.c) | 메모리 누수. 새지 않게 고친 것은 [noLeak.c](src/topic-09-dynamic-memory/06_leak/noLeak.c) |
+| [07_grow](src/topic-09-dynamic-memory/07_grow/grow.c) | `realloc`으로 늘리기 |
+| [08_struct](src/topic-09-dynamic-memory/08_struct/newMonster.c) | 구조체 빌리기 |
+| [09_node](src/topic-09-dynamic-memory/09_node/twoNodes.c) | 노드 둘을 잇기 |
+| [10_walk](src/topic-09-dynamic-memory/10_walk/walk.c) | 연결 리스트 걷기 |
+| [11_front](src/topic-09-dynamic-memory/11_front/addFront.c) | 맨 앞에 넣기 |
+| [12_insert](src/topic-09-dynamic-memory/12_insert/insertAfter.c) | 사이에 넣기 |
+| [13_remove](src/topic-09-dynamic-memory/13_remove/removeNext.c) | 빼기 |
+| [14_free](src/topic-09-dynamic-memory/14_free/freeAll.c) | 모두 돌려주기 |
+| [15_playlist](src/topic-09-dynamic-memory/15_playlist/playlist.c) | 모두 모으기: 노래 목록 |
+| [16_mistakes](src/topic-09-dynamic-memory/16_mistakes/listMistakes.c) | 자주 하는 실수. 잇는 순서를 바꾼 것은 [wrongOrder.c](src/topic-09-dynamic-memory/16_mistakes/wrongOrder.c) |
+
 ## 과제는 여기서 하지 않습니다
 
 과제는 [programming-env](https://github.com/lec-programming/programming-env)에서 **Use

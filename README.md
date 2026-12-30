@@ -199,6 +199,29 @@ Hello, world!
 | [16_battle](src/topic-06-pointers/16_battle/battle.c) | 모두 모으기: 몬스터와 싸우기 |
 | [17_mistakes](src/topic-06-pointers/17_mistakes/pointerMistakes.c) | 자주 하는 실수 셋 |
 
+### 주제 07. 포인터와 배열, 문자열
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_first](src/topic-07-arrays-strings/01_first/firstCell.c) | 포인터로 배열의 첫 칸 가리키기 |
+| [02_next](src/topic-07-arrays-strings/02_next/nextCell.c) | `p++`와 `p--`로 옆 칸 가기. 주소가 얼마나 느는지는 [stepSize.c](src/topic-07-arrays-strings/02_next/stepSize.c) |
+| [03_offset](src/topic-07-arrays-strings/03_offset/offset.c) | `*(p + 2)`와 `p[2]`. 괄호를 뺀 것은 [parenthesis.c](src/topic-07-arrays-strings/03_offset/parenthesis.c) |
+| [04_walk](src/topic-07-arrays-strings/04_walk/bonus.c) | 포인터로 배열 돌기 |
+| [05_parameter](src/topic-07-arrays-strings/05_parameter/clear.c) | 함수가 첫 칸의 주소를 받기. 일부만 넘긴 것은 [clearPart.c](src/topic-07-arrays-strings/05_parameter/clearPart.c) |
+| [06_reverse](src/topic-07-arrays-strings/06_reverse/reverse.c) | 양 끝에서 뒤집기 |
+| [07_array_mistakes](src/topic-07-arrays-strings/07_array_mistakes/arrayPointerMistakes.c) | 자주 하는 실수 셋: 배열과 포인터 |
+| [08_string](src/topic-07-arrays-strings/08_string/name.c) | 문자열 만들고 출력하기 |
+| [09_end](src/topic-07-arrays-strings/09_end/cutWord.c) | `\0`에서 멈추기 |
+| [10_length](src/topic-07-arrays-strings/10_length/getLength.c) | 길이 재기. `strlen`과 `sizeof`를 견준 것은 [lengthAndSize.c](src/topic-07-arrays-strings/10_length/lengthAndSize.c) |
+| [11_walk](src/topic-07-arrays-strings/11_walk/countLetter.c) | 글자 세기. 대문자로 바꾸는 것은 [upper.c](src/topic-07-arrays-strings/11_walk/upper.c) |
+| [12_read](src/topic-07-arrays-strings/12_read/readName.c) | 낱말 읽기. 한 줄을 읽는 것은 [readLine.c](src/topic-07-arrays-strings/12_read/readLine.c) |
+| [13_compare](src/topic-07-arrays-strings/13_compare/compare.c) | `strcmp`로 견주기 |
+| [14_copy](src/topic-07-arrays-strings/14_copy/copy.c) | `strcpy`로 복사하기 |
+| [15_literal](src/topic-07-arrays-strings/15_literal/literal.c) | 고칠 수 없는 문자열. 강제로 끝납니다 |
+| [16_palindrome](src/topic-07-arrays-strings/16_palindrome/palindrome.c) | 거꾸로 읽어도 같은 낱말 |
+| [17_secret](src/topic-07-arrays-strings/17_secret/secret.c) | 모두 모으기: 비밀 편지 |
+| [18_string_mistakes](src/topic-07-arrays-strings/18_string_mistakes/stringMistakes.c) | 자주 하는 실수 셋: 문자열 |
+
 ## 과제는 여기서 하지 않습니다
 
 과제는 [programming-env](https://github.com/lec-programming/programming-env)에서 **Use

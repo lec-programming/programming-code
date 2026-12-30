@@ -79,10 +79,14 @@ Hello, world!
 | [07_arithmetic](src/topic-02-io-expressions/07_arithmetic/arithmetic.c) | 산술 연산자 다섯 |
 | [08_division](src/topic-02-io-expressions/08_division/division.c) | 정수 나눗셈과 실수 나눗셈 |
 | [09_minutes](src/topic-02-io-expressions/09_minutes/minutes.c) | 몫과 나머지로 시간 바꾸기 |
-| [10_compound](src/topic-02-io-expressions/10_compound/compound.c) | `+=` 같은 대입 연산자 |
-| [11_increment](src/topic-02-io-expressions/11_increment/increment.c) | `++`와 `--` |
-| [12_precedence](src/topic-02-io-expressions/12_precedence/precedence.c) | 계산 순서와 괄호 |
-| [13_temperature](src/topic-02-io-expressions/13_temperature/temperature.c) | 섭씨를 화씨로 바꾸기 |
+| [10_digits](src/topic-02-io-expressions/10_digits/digits.c) | 세 자리 수를 한 자리씩 나누기 |
+| [11_compound](src/topic-02-io-expressions/11_compound/compound.c) | `+=` 같은 대입 연산자 |
+| [12_increment](src/topic-02-io-expressions/12_increment/increment.c) | `++`와 `--` |
+| [13_swap](src/topic-02-io-expressions/13_swap/swapWrong.c) | 두 변수의 값 바꾸기. 고친 것은 [swap.c](src/topic-02-io-expressions/13_swap/swap.c) |
+| [14_precedence](src/topic-02-io-expressions/14_precedence/precedence.c) | 계산 순서와 괄호 |
+| [15_average](src/topic-02-io-expressions/15_average/average.c) | 평균을 소수점까지 구하기 |
+| [16_temperature](src/topic-02-io-expressions/16_temperature/temperature.c) | 섭씨를 화씨로 바꾸기 |
+| [17_percent](src/topic-02-io-expressions/17_percent/percent.c) | 틀린 곳 찾기: 정답률이 0%로 나오는 까닭 |
 
 ## 과제는 여기서 하지 않습니다
 

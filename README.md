@@ -122,7 +122,7 @@ Hello, world!
 | [01_sizeof](src/topic-04-types-arrays/01_sizeof/sizes.c) | 타입마다 몇 바이트인지 |
 | [02_int_range](src/topic-04-types-arrays/02_int_range/intRange.c) | `int`에 담을 수 있는 범위 |
 | [03_overflow](src/topic-04-types-arrays/03_overflow/overflow.c) | 범위를 넘으면 생기는 일. 고친 것은 [longLong.c](src/topic-04-types-arrays/03_overflow/longLong.c) |
-| [04_tenth](src/topic-04-types-arrays/04_tenth/tenth.c) | 0.1 + 0.2가 0.3과 같지 않은 까닭. 맞는 식과 틀리는 식은 [compareSums.c](src/topic-04-types-arrays/04_tenth/compareSums.c), 열 번 더하기는 [tenTimes.c](src/topic-04-types-arrays/04_tenth/tenTimes.c) |
+| [04_tenth](src/topic-04-types-arrays/04_tenth/tenth.c) | 0.1 + 0.2가 0.3과 같지 않은 까닭. 맞는 식과 틀리는 식은 [compareSums.c](src/topic-04-types-arrays/04_tenth/compareSums.c), 열 번 더하기는 [tenTimes.c](src/topic-04-types-arrays/04_tenth/tenTimes.c), 1.0에서 멈추지 않는 루프는 [missOne.c](src/topic-04-types-arrays/04_tenth/missOne.c), 정수로 세는 루프는 [countSteps.c](src/topic-04-types-arrays/04_tenth/countSteps.c) |
 | [05_float](src/topic-04-types-arrays/05_float/floatDouble.c) | `float`과 `double`의 정확도 |
 | [06_close](src/topic-04-types-arrays/06_close/close.c) | 실수를 비교하는 방법 |
 | [07_char_code](src/topic-04-types-arrays/07_char_code/charCode.c) | 문자는 숫자로 저장된다 |

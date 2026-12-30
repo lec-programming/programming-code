@@ -187,13 +187,13 @@ Hello, world!
 | [04_write](src/topic-06-pointers/04_write/writeThrough.c) | 포인터로 변수 바꾸기 |
 | [05_names](src/topic-06-pointers/05_names/names.c) | `value`, `&value`, `p`, `*p`, `&p` 구별하기 |
 | [06_retarget](src/topic-06-pointers/06_retarget/retarget.c) | 다른 변수를 가리키기. `*p = b`로 쓴 것은 [copyThrough.c](src/topic-06-pointers/06_retarget/copyThrough.c) |
-| [07_two_pointers](src/topic-06-pointers/07_two_pointers/twoPointers.c) | 두 포인터가 같은 변수를 가리키기 |
+| [07_two_pointers](src/topic-06-pointers/07_two_pointers/twoPointers.c) | 두 포인터가 같은 변수를 가리키기. 종이에 화살표를 그려 볼 문제는 [drawArrows.c](src/topic-06-pointers/07_two_pointers/drawArrows.c) |
 | [08_increase](src/topic-06-pointers/08_increase/increase.c) | 가리키는 값 늘리기 |
 | [09_null](src/topic-06-pointers/09_null/nullCheck.c) | `NULL`인지 확인하기. 확인하지 않아 강제로 끝나는 것은 [nullCrash.c](src/topic-06-pointers/09_null/nullCrash.c) |
 | [10_change](src/topic-06-pointers/10_change/addOne.c) | 함수에서 부른 쪽의 변수 바꾸기 |
 | [11_swap](src/topic-06-pointers/11_swap/swap.c) | 두 변수 맞바꾸기. 주소만 맞바꾼 것은 [swapPointers.c](src/topic-06-pointers/11_swap/swapPointers.c) |
 | [12_two_results](src/topic-06-pointers/12_two_results/splitMinutes.c) | 결과를 둘 돌려주기 |
-| [13_input](src/topic-06-pointers/13_input/readAge.c) | 받은 주소를 `scanf`에 그대로 넘기기 |
+| [13_input](src/topic-06-pointers/13_input/readAge.c) | 받은 주소를 `scanf`에 그대로 넘기기. 읽은 개수까지 확인한 것은 [readAgeCount.c](src/topic-06-pointers/13_input/readAgeCount.c) |
 | [14_order](src/topic-06-pointers/14_order/sortThree.c) | 세 수를 작은 것부터 늘어놓기 |
 | [15_array_address](src/topic-06-pointers/15_array_address/arrayAddress.c) | 배열의 이름과 칸의 주소 |
 | [16_battle](src/topic-06-pointers/16_battle/battle.c) | 모두 모으기: 몬스터와 싸우기 |

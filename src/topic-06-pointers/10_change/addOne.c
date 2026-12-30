@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void addOne(int *number) {
+void addOne(int* number) {
     *number = *number + 1;
 }
 

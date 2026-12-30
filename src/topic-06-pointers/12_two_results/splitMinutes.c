@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void splitMinutes(int total, int *hour, int *minute) {
+void splitMinutes(int total, int* hour, int* minute) {
     *hour = total / 60;
     *minute = total % 60;
 }

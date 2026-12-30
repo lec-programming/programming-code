@@ -183,7 +183,7 @@ Hello, world!
 | --- | --- |
 | [01_copy](src/topic-06-pointers/01_copy/swapCopy.c) | 맞바꾸지 못하는 `swap`: 값만 복사했을 때 |
 | [02_address](src/topic-06-pointers/02_address/address.c) | `&`와 `%p`로 주소 보기 |
-| [03_pointer](src/topic-06-pointers/03_pointer/pointer.c) | 포인터 만들고 따라가기 |
+| [03_pointer](src/topic-06-pointers/03_pointer/pointer.c) | 포인터 만들고 따라가기. 한 줄에 둘을 만든 것은 [oneLine.c](src/topic-06-pointers/03_pointer/oneLine.c) |
 | [04_write](src/topic-06-pointers/04_write/writeThrough.c) | 포인터로 변수 바꾸기 |
 | [05_names](src/topic-06-pointers/05_names/names.c) | `value`, `&value`, `p`, `*p`, `&p` 구별하기 |
 | [06_retarget](src/topic-06-pointers/06_retarget/retarget.c) | 다른 변수를 가리키기. `*p = b`로 쓴 것은 [copyThrough.c](src/topic-06-pointers/06_retarget/copyThrough.c) |

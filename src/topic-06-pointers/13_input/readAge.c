@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int readAge(int *age) {
+int readAge(int* age) {
     printf("나이: ");
     scanf("%d", age);
     return *age >= 0;

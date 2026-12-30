@@ -2,7 +2,7 @@
 
 int main(void) {
     int value = 50;
-    int *p = &value;
+    int* p = &value;
 
     printf("value:  %d\n", value);
     printf("&value: %p\n", &value);

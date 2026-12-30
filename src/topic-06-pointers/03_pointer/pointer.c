@@ -2,7 +2,7 @@
 
 int main(void) {
     int age = 20;
-    int *p = &age;
+    int* p = &age;
 
     printf("%p\n", &age);
     printf("%p\n", p);

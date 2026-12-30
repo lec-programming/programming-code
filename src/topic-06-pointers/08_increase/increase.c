@@ -2,7 +2,7 @@
 
 int main(void) {
     int coins = 5;
-    int *p = &coins;
+    int* p = &coins;
 
     *p = *p + 1;
     printf("%d\n", coins);

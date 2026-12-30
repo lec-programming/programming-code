@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void attack(int *hp, int damage) {
+void attack(int* hp, int damage) {
     *hp = *hp - damage;
     if (*hp < 0) {
         *hp = 0;

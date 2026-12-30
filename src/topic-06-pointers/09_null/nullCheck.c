@@ -2,7 +2,7 @@
 
 int main(void) {
     int age = 20;
-    int *p = NULL;
+    int* p = NULL;
 
     if (p == NULL) {
         printf("가리키는 곳이 없습니다.\n");

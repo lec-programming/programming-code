@@ -1,11 +1,11 @@
 #include <stdio.h>
 
-void splitMinutes(int total, int *hour, int *minute) {
+void splitMinutes(int total, int* hour, int* minute) {
     *hour = total / 60;
     *minute = total % 60;
 }
 
-void addCoins(int *coins, int amount) {
+void addCoins(int* coins, int amount) {
     *coins = *coins + amount;
 }
 
@@ -16,7 +16,7 @@ int main(void) {
     int copy = coins;
     int a = 1;
     int b = 2;
-    int *p = &a;
+    int* p = &a;
 
     splitMinutes(135, &minute, &hour);
     printf("%d시간 %d분\n", hour, minute);

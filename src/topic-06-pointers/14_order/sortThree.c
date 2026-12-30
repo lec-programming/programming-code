@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void order(int *a, int *b) {
+void order(int* a, int* b) {
     if (*a > *b) {
         int temp = *a;
         *a = *b;

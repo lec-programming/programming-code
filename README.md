@@ -66,6 +66,7 @@ Hello, world!
 | [03_variables](src/topic-01-intro/03_variables/variables.c) | 변수의 선언과 대입 |
 | [04_data_types](src/topic-01-intro/04_data_types/dataTypes.c) | 기본 데이터 타입 |
 | [05_truncate](src/topic-01-intro/05_truncate/truncate.c) | 정수 변수에 실수를 넣으면 |
+| [06_quiz](src/topic-01-intro/06_quiz/newLine.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 02. 입출력과 표현식
 
@@ -89,6 +90,7 @@ Hello, world!
 | [16_temperature](src/topic-02-io-expressions/16_temperature/temperature.c) | 섭씨를 화씨로 바꾸기 |
 | [17_percent](src/topic-02-io-expressions/17_percent/percent.c) | 틀린 곳 찾기: 정답률이 0%로 나오는 까닭 |
 | [18_mistakes](src/topic-02-io-expressions/18_mistakes/divisionMistakes.c) | 자주 하는 실수 셋: 나눗셈 |
+| [19_quiz](src/topic-02-io-expressions/19_quiz/oneDigit.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 03. 선택문과 루프
 
@@ -117,6 +119,7 @@ Hello, world!
 | [21_break_nested](src/topic-03-control-flow/21_break_nested/breakNested.c) | `break`가 나가는 범위 |
 | [22_guess](src/topic-03-control-flow/22_guess/guess.c) | 모두 모으기: 숫자 맞히기 |
 | [23_mistakes](src/topic-03-control-flow/23_mistakes/flowMistakes.c) | 자주 하는 실수 둘: 루프 |
+| [24_quiz](src/topic-03-control-flow/24_quiz/both.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 04. 기본 타입과 배열
 
@@ -155,6 +158,7 @@ Hello, world!
 | [31_picture](src/topic-04-types-arrays/31_picture/picture.c) | 2차원 배열로 그림 그리기 |
 | [32_vote](src/topic-04-types-arrays/32_vote/vote.c) | 모두 모으기: 투표 결과를 막대그래프로 |
 | [33_mistakes](src/topic-04-types-arrays/33_mistakes/arrayMistakes.c) | 자주 하는 실수 셋: 배열 |
+| [34_quiz](src/topic-04-types-arrays/34_quiz/letterPlus.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 05. 함수
 
@@ -179,6 +183,7 @@ Hello, world!
 | [17_split](src/topic-05-functions/17_split/guessGame.c) | 숫자 맞히기를 함수로 나누기 |
 | [18_check](src/topic-05-functions/18_check/leapYear.c) | 답을 아는 값으로 확인하기. 고친 것은 [leapYearFixed.c](src/topic-05-functions/18_check/leapYearFixed.c) |
 | [19_mistakes](src/topic-05-functions/19_mistakes/callMistakes.c) | 자주 하는 실수 셋 |
+| [20_quiz](src/topic-05-functions/20_quiz/innerFirst.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 06. 포인터
 
@@ -201,6 +206,7 @@ Hello, world!
 | [15_array_address](src/topic-06-pointers/15_array_address/arrayAddress.c) | 배열의 이름과 칸의 주소 |
 | [16_battle](src/topic-06-pointers/16_battle/battle.c) | 모두 모으기: 몬스터와 싸우기 |
 | [17_mistakes](src/topic-06-pointers/17_mistakes/pointerMistakes.c) | 자주 하는 실수 셋 |
+| [18_quiz](src/topic-06-pointers/18_quiz/follow.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 07. 포인터와 배열, 문자열
 
@@ -224,6 +230,7 @@ Hello, world!
 | [16_palindrome](src/topic-07-arrays-strings/16_palindrome/palindrome.c) | 거꾸로 읽어도 같은 낱말 |
 | [17_secret](src/topic-07-arrays-strings/17_secret/secret.c) | 모두 모으기: 비밀 편지 |
 | [18_string_mistakes](src/topic-07-arrays-strings/18_string_mistakes/stringMistakes.c) | 자주 하는 실수 셋: 문자열 |
+| [19_quiz](src/topic-07-arrays-strings/19_quiz/starFirst.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 08. 구조체
 
@@ -244,6 +251,7 @@ Hello, world!
 | [13_size](src/topic-08-structs/13_size/size.c) | 구조체의 크기 |
 | [14_battle](src/topic-08-structs/14_battle/battle.c) | 모두 모으기: 몬스터와 싸우기, 다시 |
 | [15_mistakes](src/topic-08-structs/15_mistakes/structMistakes.c) | 자주 하는 실수 셋 |
+| [16_quiz](src/topic-08-structs/16_quiz/pickCard.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 09. 동적 메모리와 연결 리스트
 
@@ -265,6 +273,7 @@ Hello, world!
 | [14_free](src/topic-09-dynamic-memory/14_free/freeAll.c) | 모두 돌려주기 |
 | [15_playlist](src/topic-09-dynamic-memory/15_playlist/playlist.c) | 모두 모으기: 노래 목록 |
 | [16_mistakes](src/topic-09-dynamic-memory/16_mistakes/listMistakes.c) | 자주 하는 실수. 잇는 순서를 바꾼 것은 [wrongOrder.c](src/topic-09-dynamic-memory/16_mistakes/wrongOrder.c) |
+| [17_quiz](src/topic-09-dynamic-memory/17_quiz/borrow.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 실습 1. AI 에이전트 입문
 

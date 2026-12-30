@@ -88,6 +88,7 @@ Hello, world!
 | [15_average](src/topic-02-io-expressions/15_average/average.c) | 평균을 소수점까지 구하기 |
 | [16_temperature](src/topic-02-io-expressions/16_temperature/temperature.c) | 섭씨를 화씨로 바꾸기 |
 | [17_percent](src/topic-02-io-expressions/17_percent/percent.c) | 틀린 곳 찾기: 정답률이 0%로 나오는 까닭 |
+| [18_mistakes](src/topic-02-io-expressions/18_mistakes/divisionMistakes.c) | 자주 하는 실수 셋: 나눗셈 |
 
 ### 주제 03. 선택문과 루프
 
@@ -115,6 +116,7 @@ Hello, world!
 | [20_stars](src/topic-03-control-flow/20_stars/stars.c) | 별 찍기 |
 | [21_break_nested](src/topic-03-control-flow/21_break_nested/breakNested.c) | `break`가 나가는 범위 |
 | [22_guess](src/topic-03-control-flow/22_guess/guess.c) | 모두 모으기: 숫자 맞히기 |
+| [23_mistakes](src/topic-03-control-flow/23_mistakes/flowMistakes.c) | 자주 하는 실수 둘: 루프 |
 
 ### 주제 04. 기본 타입과 배열
 

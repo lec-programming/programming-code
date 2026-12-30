@@ -271,6 +271,13 @@ Hello, world!
 | [02_explain](src/lab-01-ai-agent/02_explain/mystery.c) | 무엇을 하는 함수인지 설명해 달라고 한다 |
 | [03_add](src/lab-01-ai-agent/03_add/guess.c) | 숫자 맞히기 게임. 기능을 하나 더한다 |
 
+### 실습 3. AI 에이전트 제대로 쓰기
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_limit](src/lab-03-agent-workflow/01_limit/firstTry.c) | 에이전트의 첫 답. 다섯 번째에 맞혀도 졌다고 나온다. 고친 것은 [guessLimit.c](src/lab-03-agent-workflow/01_limit/guessLimit.c) |
+| [02_test](src/lab-03-agent-workflow/02_test/testFail.c) | 경계를 확인하는 테스트. 고쳐서 모두 통과한 것은 [testLimit.c](src/lab-03-agent-workflow/02_test/testLimit.c) |
+
 ## 과제는 여기서 하지 않습니다
 
 과제는 [programming-env](https://github.com/lec-programming/programming-env)에서 **Use

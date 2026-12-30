@@ -4,7 +4,6 @@
   "configurations": [
     {
       "name": "container",
-      "includePath": ["${fileDirname}"],
       "compilerPath": "/usr/bin/gcc",
       "cStandard": "c17"
     }

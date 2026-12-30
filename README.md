@@ -278,6 +278,20 @@ Hello, world!
 | [01_limit](src/lab-03-agent-workflow/01_limit/firstTry.c) | 에이전트의 첫 답. 다섯 번째에 맞혀도 졌다고 나온다. 고친 것은 [guessLimit.c](src/lab-03-agent-workflow/01_limit/guessLimit.c) |
 | [02_test](src/lab-03-agent-workflow/02_test/testFail.c) | 경계를 확인하는 테스트. 고쳐서 모두 통과한 것은 [testLimit.c](src/lab-03-agent-workflow/02_test/testLimit.c) |
 
+### C 총정리
+
+| 예제 | 내용 |
+| --- | --- |
+| 01_expression | 출력 맞히기: 계산. [divide.c](src/review-c/01_expression/divide.c), [order.c](src/review-c/01_expression/order.c), [overwrite.c](src/review-c/01_expression/overwrite.c) |
+| 02_control | 출력 맞히기: 조건과 루프. [firstTrue.c](src/review-c/02_control/firstTrue.c), [lastValue.c](src/review-c/02_control/lastValue.c), [skipStop.c](src/review-c/02_control/skipStop.c) |
+| 03_type_array | 출력 맞히기: 타입과 배열. [letters.c](src/review-c/03_type_array/letters.c), [tenth.c](src/review-c/03_type_array/tenth.c), [index.c](src/review-c/03_type_array/index.c) |
+| 04_function | 출력 맞히기: 함수. [copy.c](src/review-c/04_function/copy.c), [twice.c](src/review-c/04_function/twice.c), [returnNow.c](src/review-c/04_function/returnNow.c) |
+| 05_pointer | 출력 맞히기: 포인터. [through.c](src/review-c/05_pointer/through.c), [repoint.c](src/review-c/05_pointer/repoint.c), [addTenTo.c](src/review-c/05_pointer/addTenTo.c) |
+| 06_string | 출력 맞히기: 배열과 문자열. [step.c](src/review-c/06_string/step.c), [cut.c](src/review-c/06_string/cut.c), [size.c](src/review-c/06_string/size.c) |
+| 07_struct | 출력 맞히기: 구조체. [copyCard.c](src/review-c/07_struct/copyCard.c), [arrow.c](src/review-c/07_struct/arrow.c) |
+| 08_memory | 출력 맞히기: 연결 리스트. [front.c](src/review-c/08_memory/front.c) |
+| [09_all](src/review-c/09_all/fridge.c) | 모두 모으기: 유통기한이 가까운 음식 |
+
 ## 과제는 여기서 하지 않습니다
 
 과제는 [programming-env](https://github.com/lec-programming/programming-env)에서 **Use

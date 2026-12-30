@@ -152,6 +152,7 @@ Hello, world!
 | [30_row_sum](src/topic-04-types-arrays/30_row_sum/rowSum.c) | 행마다 더하기 |
 | [31_picture](src/topic-04-types-arrays/31_picture/picture.c) | 2차원 배열로 그림 그리기 |
 | [32_vote](src/topic-04-types-arrays/32_vote/vote.c) | 모두 모으기: 투표 결과를 막대그래프로 |
+| [33_mistakes](src/topic-04-types-arrays/33_mistakes/arrayMistakes.c) | 자주 하는 실수 셋: 배열 |
 
 ### 주제 05. 함수
 

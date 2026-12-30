@@ -65,6 +65,7 @@ Hello, world!
 | [02_comments](src/topic-01-intro/02_comments/comments.c) | 주석 |
 | [03_variables](src/topic-01-intro/03_variables/variables.c) | 변수의 선언과 대입 |
 | [04_data_types](src/topic-01-intro/04_data_types/dataTypes.c) | 기본 데이터 타입 |
+| [05_truncate](src/topic-01-intro/05_truncate/truncate.c) | 정수 변수에 실수를 넣으면 |
 
 ### 주제 02. 입출력과 표현식
 

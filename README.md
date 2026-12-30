@@ -132,7 +132,7 @@ Hello, world!
 | [10_upper](src/topic-04-types-arrays/10_upper/upper.c) | 소문자를 대문자로 바꾸기 |
 | [11_mixed](src/topic-04-types-arrays/11_mixed/mixed.c) | 정수와 실수를 섞어 계산하기 |
 | [12_cast](src/topic-04-types-arrays/12_cast/castAverage.c) | `(double)`을 어디에 붙일까 |
-| [13_round](src/topic-04-types-arrays/13_round/roundOff.c) | 버림과 반올림. 1.15달러가 114센트로 나오는 것은 [cents.c](src/topic-04-types-arrays/13_round/cents.c), 결과를 먼저 맞혀 보는 여섯 줄은 [sixResults.c](src/topic-04-types-arrays/13_round/sixResults.c) |
+| [13_round](src/topic-04-types-arrays/13_round/roundOff.c) | 버림과 반올림. 1.15달러가 114센트로 나오는 것은 [cents.c](src/topic-04-types-arrays/13_round/cents.c), 결과를 먼저 맞혀 보는 여섯 줄은 [sixResults.c](src/topic-04-types-arrays/13_round/sixResults.c), 자주 하는 실수는 [typeMistakes.c](src/topic-04-types-arrays/13_round/typeMistakes.c) |
 | [14_array](src/topic-04-types-arrays/14_array/scores.c) | 배열 만들기와 한 칸 꺼내기 |
 | [15_array_init](src/topic-04-types-arrays/15_array_init/initArray.c) | 배열의 첫 값 넣기 |
 | [16_traverse](src/topic-04-types-arrays/16_traverse/printAll.c) | 루프로 모든 칸 보기 |

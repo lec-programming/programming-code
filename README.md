@@ -88,6 +88,33 @@ Hello, world!
 | [16_temperature](src/topic-02-io-expressions/16_temperature/temperature.c) | 섭씨를 화씨로 바꾸기 |
 | [17_percent](src/topic-02-io-expressions/17_percent/percent.c) | 틀린 곳 찾기: 정답률이 0%로 나오는 까닭 |
 
+### 주제 03. 선택문과 루프
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_compare](src/topic-03-control-flow/01_compare/compare.c) | 비교 연산자 |
+| [02_logic](src/topic-03-control-flow/02_logic/logic.c) | 논리 연산자로 조건 묶기 |
+| [03_if](src/topic-03-control-flow/03_if/umbrella.c) | 조건이 참일 때만 실행하기 |
+| [04_if_else](src/topic-03-control-flow/04_if_else/evenOdd.c) | 둘 중 하나 실행하기 |
+| [05_else_if](src/topic-03-control-flow/05_else_if/grade.c) | 여럿 중 하나 실행하기. 순서를 틀리게 둔 것은 [gradeWrong.c](src/topic-03-control-flow/05_else_if/gradeWrong.c) |
+| [06_nested_if](src/topic-03-control-flow/06_nested_if/entrance.c) | `if` 안의 `if` |
+| [07_switch](src/topic-03-control-flow/07_switch/hand.c) | 번호로 고르기 |
+| [08_switch_group](src/topic-03-control-flow/08_switch_group/daysInMonth.c) | 여러 `case`를 한곳으로 보내기 |
+| [09_while](src/topic-03-control-flow/09_while/countdown.c) | 참인 동안 되풀이하기 |
+| [10_doubling](src/topic-03-control-flow/10_doubling/doubling.c) | 몇 번 할지 모를 때 |
+| [11_sentinel](src/topic-03-control-flow/11_sentinel/sumUntilZero.c) | 0을 칠 때까지 더하기 |
+| [12_do_while](src/topic-03-control-flow/12_do_while/countDigits.c) | 몇 자리 수인지 세기. 0도 맞게 세는 것은 [countDigitsDo.c](src/topic-03-control-flow/12_do_while/countDigitsDo.c) |
+| [13_for](src/topic-03-control-flow/13_for/count.c) | 횟수가 정해졌을 때 |
+| [14_for_sum](src/topic-03-control-flow/14_for_sum/sum.c) | 더해서 모으기. 틀린 곳 찾기는 [sumWrong.c](src/topic-03-control-flow/14_for_sum/sumWrong.c) |
+| [15_times_table](src/topic-03-control-flow/15_times_table/timesTable.c) | 구구단 한 단 |
+| [16_for_if](src/topic-03-control-flow/16_for_if/divisors.c) | 루프 안의 `if`로 고르기 |
+| [17_break](src/topic-03-control-flow/17_break/firstMultiple.c) | 찾으면 그만두기 |
+| [18_continue](src/topic-03-control-flow/18_continue/skip.c) | 이번만 건너뛰기 |
+| [19_nested](src/topic-03-control-flow/19_nested/pairs.c) | 루프 안의 루프 |
+| [20_stars](src/topic-03-control-flow/20_stars/stars.c) | 별 찍기 |
+| [21_break_nested](src/topic-03-control-flow/21_break_nested/breakNested.c) | `break`가 나가는 범위 |
+| [22_guess](src/topic-03-control-flow/22_guess/guess.c) | 모두 모으기: 숫자 맞히기 |
+
 ## 과제는 여기서 하지 않습니다
 
 과제는 [programming-env](https://github.com/lec-programming/programming-env)에서 **Use

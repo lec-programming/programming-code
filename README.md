@@ -222,6 +222,26 @@ Hello, world!
 | [17_secret](src/topic-07-arrays-strings/17_secret/secret.c) | 모두 모으기: 비밀 편지 |
 | [18_string_mistakes](src/topic-07-arrays-strings/18_string_mistakes/stringMistakes.c) | 자주 하는 실수 셋: 문자열 |
 
+### 주제 08. 구조체
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_separate](src/topic-08-structs/01_separate/separate.c) | 묶지 않으면 변수가 몇 개나 필요한지 |
+| [02_define](src/topic-08-structs/02_define/monster.c) | 구조체 만들고 쓰기. 멤버의 이름을 적어 채운 것은 [named.c](src/topic-08-structs/02_define/named.c) |
+| [03_copy](src/topic-08-structs/03_copy/copyMonster.c) | `=`로 통째로 베끼기 |
+| [04_read](src/topic-08-structs/04_read/readHero.c) | 멤버에 입력받기 |
+| [05_array](src/topic-08-structs/05_array/party.c) | 구조체 배열. 루프로 세는 것은 [countAlive.c](src/topic-08-structs/05_array/countAlive.c) |
+| [06_function](src/topic-08-structs/06_function/printMonster.c) | 함수에 넘기기. 베낀 카드만 고친 것은 [hitCopy.c](src/topic-08-structs/06_function/hitCopy.c) |
+| [07_pointer](src/topic-08-structs/07_pointer/arrow.c) | `(*p).hp`와 `p->hp` |
+| [08_change](src/topic-08-structs/08_change/hit.c) | 주소를 넘겨 고치기 |
+| [09_walk](src/topic-08-structs/09_walk/healAll.c) | 포인터로 구조체 배열 돌기 |
+| [10_return](src/topic-08-structs/10_return/makeMonster.c) | 구조체를 돌려주는 함수 |
+| [11_typedef](src/topic-08-structs/11_typedef/point.c) | `typedef`로 짧은 이름 붙이기 |
+| [12_nested](src/topic-08-structs/12_nested/student.c) | 구조체 속의 구조체 |
+| [13_size](src/topic-08-structs/13_size/size.c) | 구조체의 크기 |
+| [14_battle](src/topic-08-structs/14_battle/battle.c) | 모두 모으기: 몬스터와 싸우기, 다시 |
+| [15_mistakes](src/topic-08-structs/15_mistakes/structMistakes.c) | 자주 하는 실수 셋 |
+
 ## 과제는 여기서 하지 않습니다
 
 과제는 [programming-env](https://github.com/lec-programming/programming-env)에서 **Use

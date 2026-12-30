@@ -65,6 +65,7 @@ Hello, world!
 | [02_comments](src/topic-01-intro/02_comments/comments.c) | 주석 |
 | [03_variables](src/topic-01-intro/03_variables/variables.c) | 변수의 선언과 대입 |
 | [04_data_types](src/topic-01-intro/04_data_types/dataTypes.c) | 기본 데이터 타입 |
+| [05_truncate](src/topic-01-intro/05_truncate/truncate.c) | 정수 변수에 실수를 넣으면 |
 
 ### 주제 02. 입출력과 표현식
 
@@ -114,6 +115,43 @@ Hello, world!
 | [20_stars](src/topic-03-control-flow/20_stars/stars.c) | 별 찍기 |
 | [21_break_nested](src/topic-03-control-flow/21_break_nested/breakNested.c) | `break`가 나가는 범위 |
 | [22_guess](src/topic-03-control-flow/22_guess/guess.c) | 모두 모으기: 숫자 맞히기 |
+
+### 주제 04. 기본 타입과 배열
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_sizeof](src/topic-04-types-arrays/01_sizeof/sizes.c) | 타입마다 몇 바이트인지 |
+| [02_int_range](src/topic-04-types-arrays/02_int_range/intRange.c) | `int`에 담을 수 있는 범위 |
+| [03_overflow](src/topic-04-types-arrays/03_overflow/overflow.c) | 범위를 넘으면 생기는 일. 고친 것은 [longLong.c](src/topic-04-types-arrays/03_overflow/longLong.c) |
+| [04_tenth](src/topic-04-types-arrays/04_tenth/tenth.c) | 0.1 + 0.2가 0.3과 같지 않은 까닭. 맞는 식과 틀리는 식은 [compareSums.c](src/topic-04-types-arrays/04_tenth/compareSums.c), 열 번 더하기는 [tenTimes.c](src/topic-04-types-arrays/04_tenth/tenTimes.c), 1.0에서 멈추지 않는 루프는 [missOne.c](src/topic-04-types-arrays/04_tenth/missOne.c), 정수로 세는 루프는 [countSteps.c](src/topic-04-types-arrays/04_tenth/countSteps.c) |
+| [05_float](src/topic-04-types-arrays/05_float/floatDouble.c) | `float`과 `double`의 정확도 |
+| [06_close](src/topic-04-types-arrays/06_close/close.c) | 실수를 비교하는 방법 |
+| [07_char_code](src/topic-04-types-arrays/07_char_code/charCode.c) | 문자는 숫자로 저장된다 |
+| [08_alphabet](src/topic-04-types-arrays/08_alphabet/alphabet.c) | 문자로 도는 루프 |
+| [09_digit_char](src/topic-04-types-arrays/09_digit_char/digitChar.c) | 숫자 글자 `'7'`을 7로 바꾸기 |
+| [10_upper](src/topic-04-types-arrays/10_upper/upper.c) | 소문자를 대문자로 바꾸기 |
+| [11_mixed](src/topic-04-types-arrays/11_mixed/mixed.c) | 정수와 실수를 섞어 계산하기 |
+| [12_cast](src/topic-04-types-arrays/12_cast/castAverage.c) | `(double)`을 어디에 붙일까 |
+| [13_round](src/topic-04-types-arrays/13_round/roundOff.c) | 버림과 반올림. 1.15달러가 114센트로 나오는 것은 [cents.c](src/topic-04-types-arrays/13_round/cents.c), 결과를 먼저 맞혀 보는 여섯 줄은 [sixResults.c](src/topic-04-types-arrays/13_round/sixResults.c), 자주 하는 실수는 [typeMistakes.c](src/topic-04-types-arrays/13_round/typeMistakes.c) |
+| [14_array](src/topic-04-types-arrays/14_array/scores.c) | 배열 만들기와 한 칸 꺼내기 |
+| [15_array_init](src/topic-04-types-arrays/15_array_init/initArray.c) | 배열의 첫 값 넣기 |
+| [16_traverse](src/topic-04-types-arrays/16_traverse/printAll.c) | 루프로 모든 칸 보기 |
+| [17_out_of_range](src/topic-04-types-arrays/17_out_of_range/outOfRange.c) | 틀린 곳 찾기: 배열에 없는 칸 |
+| [18_define](src/topic-04-types-arrays/18_define/constantSize.c) | 칸 수에 이름 붙이기 |
+| [19_length](src/topic-04-types-arrays/19_length/arrayLength.c) | 칸 수를 계산하기 |
+| [20_array_input](src/topic-04-types-arrays/20_array_input/readArray.c) | 배열에 입력받기 |
+| [21_average](src/topic-04-types-arrays/21_average/averageTemp.c) | 배열의 평균 |
+| [22_max](src/topic-04-types-arrays/22_max/maxWrong.c) | 틀린 곳 찾기: 가장 큰 값. 고친 것은 [maxValue.c](src/topic-04-types-arrays/22_max/maxValue.c) |
+| [23_search](src/topic-04-types-arrays/23_search/search.c) | 앞에서부터 하나씩 찾기 |
+| [24_reverse](src/topic-04-types-arrays/24_reverse/reverse.c) | 거꾸로 출력하기 |
+| [25_copy](src/topic-04-types-arrays/25_copy/copyArray.c) | 배열 복사하기 |
+| [26_neighbors](src/topic-04-types-arrays/26_neighbors/rising.c) | 옆 칸과 견주기 |
+| [27_count](src/topic-04-types-arrays/27_count/dice.c) | 값마다 몇 번 나왔는지 세기 |
+| [28_grid](src/topic-04-types-arrays/28_grid/seats.c) | 2차원 배열 만들기 |
+| [29_grid_loop](src/topic-04-types-arrays/29_grid_loop/printGrid.c) | 행과 열로 돌기 |
+| [30_row_sum](src/topic-04-types-arrays/30_row_sum/rowSum.c) | 행마다 더하기 |
+| [31_picture](src/topic-04-types-arrays/31_picture/picture.c) | 2차원 배열로 그림 그리기 |
+| [32_vote](src/topic-04-types-arrays/32_vote/vote.c) | 모두 모으기: 투표 결과를 막대그래프로 |
 
 ## 과제는 여기서 하지 않습니다
 

@@ -19,7 +19,9 @@ int main(void) {
 
     while (hero.hp > 0 && slime.hp > 0) {
         attack(&hero, &slime);
-        attack(&slime, &hero);
+        if (slime.hp > 0) {
+            attack(&slime, &hero);
+        }
         printf("%d %d\n", hero.hp, slime.hp);
     }
     return 0;

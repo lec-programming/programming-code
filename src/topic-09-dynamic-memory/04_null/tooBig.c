@@ -2,7 +2,7 @@
 #include <stdlib.h>
 
 int main(void) {
-    long size = 1000000000000000;
+    long long size = 1000000000000000;
     char* p = malloc(size);
 
     if (p == NULL) {

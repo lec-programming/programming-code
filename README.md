@@ -263,6 +263,14 @@ Hello, world!
 | [15_playlist](src/topic-09-dynamic-memory/15_playlist/playlist.c) | 모두 모으기: 노래 목록 |
 | [16_mistakes](src/topic-09-dynamic-memory/16_mistakes/listMistakes.c) | 자주 하는 실수. 잇는 순서를 바꾼 것은 [wrongOrder.c](src/topic-09-dynamic-memory/16_mistakes/wrongOrder.c) |
 
+### 실습 1. AI 에이전트 입문
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_fix](src/lab-01-ai-agent/01_fix/split.c) | 1원이 모자란 나누기. 에이전트에게 고쳐 달라고 한다 |
+| [02_explain](src/lab-01-ai-agent/02_explain/mystery.c) | 무엇을 하는 함수인지 설명해 달라고 한다 |
+| [03_add](src/lab-01-ai-agent/03_add/guess.c) | 숫자 맞히기 게임. 기능을 하나 더한다 |
+
 ## 과제는 여기서 하지 않습니다
 
 과제는 [programming-env](https://github.com/lec-programming/programming-env)에서 **Use

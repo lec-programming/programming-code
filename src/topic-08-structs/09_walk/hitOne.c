@@ -12,11 +12,12 @@ void hit(Monster* target, int damage) {
 
 int main(void) {
     Monster party[3] = {
-        {"slime", 30, 5}, {"bat", 12, 3}, {"wolf", 45, 9}
+        {"slime", 30, 5},
+        {"bat", 12, 3},
+        {"wolf", 45, 9}
     };
 
     hit(&party[1], 8);
-    printf("%s %d\n", party[0].name, party[0].hp);
-    printf("%s %d\n", party[1].name, party[1].hp);
+    printf("%d %d\n", party[0].hp, party[1].hp);
     return 0;
 }

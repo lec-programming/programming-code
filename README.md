@@ -241,7 +241,7 @@ Hello, world!
 | [02_define](src/topic-08-structs/02_define/monster.c) | 구조체 만들고 쓰기. 멤버의 이름을 적어 채운 것은 [named.c](src/topic-08-structs/02_define/named.c) |
 | [03_copy](src/topic-08-structs/03_copy/copyMonster.c) | `=`로 통째로 베끼기 |
 | [04_read](src/topic-08-structs/04_read/readHero.c) | 멤버에 입력받기 |
-| [05_array](src/topic-08-structs/05_array/party.c) | 구조체 배열. 루프로 세는 것은 [countAlive.c](src/topic-08-structs/05_array/countAlive.c), 입력받아 채우는 것은 [readParty.c](src/topic-08-structs/05_array/readParty.c) |
+| [05_array](src/topic-08-structs/05_array/party.c) | 구조체 배열. 루프로 세는 것은 [countAlive.c](src/topic-08-structs/05_array/countAlive.c), 입력받아 채우는 것은 [readTeam.c](src/topic-08-structs/05_array/readTeam.c) |
 | [06_function](src/topic-08-structs/06_function/printMonster.c) | 함수에 넘기기. 베낀 카드만 고친 것은 [hitCopy.c](src/topic-08-structs/06_function/hitCopy.c) |
 | [07_pointer](src/topic-08-structs/07_pointer/arrow.c) | `(*p).hp`와 `p->hp` |
 | [08_change](src/topic-08-structs/08_change/hit.c) | 주소를 넘겨 고치기 |

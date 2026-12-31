@@ -14,7 +14,9 @@ void showAll(Monster* party, int count) {
 
 int main(void) {
     Monster party[3] = {
-        {"slime", 30, 5}, {"bat", 12, 3}, {"wolf", 45, 9}
+        {"slime", 30, 5},
+        {"bat", 12, 3},
+        {"wolf", 45, 9}
     };
 
     showAll(party, 3);

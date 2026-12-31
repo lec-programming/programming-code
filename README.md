@@ -244,7 +244,7 @@ Hello, world!
 | [06_function](src/topic-08-structs/06_function/printMonster.c) | 함수에 넘기기. 베낀 카드만 고친 것은 [hitCopy.c](src/topic-08-structs/06_function/hitCopy.c) |
 | [07_pointer](src/topic-08-structs/07_pointer/arrow.c) | `(*p).hp`와 `p->hp` |
 | [08_change](src/topic-08-structs/08_change/hit.c) | 주소를 넘겨 고치기 |
-| [09_walk](src/topic-08-structs/09_walk/healAll.c) | 포인터로 구조체 배열 돌기 |
+| [09_walk](src/topic-08-structs/09_walk/healAll.c) | 포인터로 구조체 배열 돌기. 점과 화살표를 견준 것은 [dotArrow.c](src/topic-08-structs/09_walk/dotArrow.c) |
 | [10_return](src/topic-08-structs/10_return/makeMonster.c) | 구조체를 돌려주는 함수 |
 | [11_typedef](src/topic-08-structs/11_typedef/point.c) | `typedef`로 짧은 이름 붙이기 |
 | [12_nested](src/topic-08-structs/12_nested/student.c) | 구조체 속의 구조체 |

@@ -28,9 +28,12 @@ int main(void) {
     list = addFront(list, "Blue");
 
     Song* found = findSong(list, "Dawn");
-    printf("%s\n", found->title);
-    found = findSong(list, "Rain");
-    printf("%d\n", found == NULL);
+    if (found != NULL) {
+        printf("%s 찾음\n", found->title);
+    }
+    if (findSong(list, "Rain") == NULL) {
+        printf("Rain 없음\n");
+    }
 
     free(list->next);
     free(list);

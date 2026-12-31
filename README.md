@@ -66,6 +66,7 @@ Hello, world!
 | [03_variables](src/topic-01-intro/03_variables/variables.c) | 변수의 선언과 대입 |
 | [04_data_types](src/topic-01-intro/04_data_types/dataTypes.c) | 기본 데이터 타입 |
 | [05_truncate](src/topic-01-intro/05_truncate/truncate.c) | 정수 변수에 실수를 넣으면 |
+| [06_quiz](src/topic-01-intro/06_quiz/newLine.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 02. 입출력과 표현식
 
@@ -88,6 +89,8 @@ Hello, world!
 | [15_average](src/topic-02-io-expressions/15_average/average.c) | 평균을 소수점까지 구하기 |
 | [16_temperature](src/topic-02-io-expressions/16_temperature/temperature.c) | 섭씨를 화씨로 바꾸기 |
 | [17_percent](src/topic-02-io-expressions/17_percent/percent.c) | 틀린 곳 찾기: 정답률이 0%로 나오는 까닭 |
+| [18_mistakes](src/topic-02-io-expressions/18_mistakes/divisionMistakes.c) | 자주 하는 실수 셋: 나눗셈 |
+| [19_quiz](src/topic-02-io-expressions/19_quiz/oneDigit.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 03. 선택문과 루프
 
@@ -115,6 +118,8 @@ Hello, world!
 | [20_stars](src/topic-03-control-flow/20_stars/stars.c) | 별 찍기 |
 | [21_break_nested](src/topic-03-control-flow/21_break_nested/breakNested.c) | `break`가 나가는 범위 |
 | [22_guess](src/topic-03-control-flow/22_guess/guess.c) | 모두 모으기: 숫자 맞히기 |
+| [23_mistakes](src/topic-03-control-flow/23_mistakes/flowMistakes.c) | 자주 하는 실수 둘: 루프 |
+| [24_quiz](src/topic-03-control-flow/24_quiz/both.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 04. 기본 타입과 배열
 
@@ -152,6 +157,8 @@ Hello, world!
 | [30_row_sum](src/topic-04-types-arrays/30_row_sum/rowSum.c) | 행마다 더하기 |
 | [31_picture](src/topic-04-types-arrays/31_picture/picture.c) | 2차원 배열로 그림 그리기 |
 | [32_vote](src/topic-04-types-arrays/32_vote/vote.c) | 모두 모으기: 투표 결과를 막대그래프로 |
+| [33_mistakes](src/topic-04-types-arrays/33_mistakes/arrayMistakes.c) | 자주 하는 실수 셋: 배열 |
+| [34_quiz](src/topic-04-types-arrays/34_quiz/letterPlus.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 05. 함수
 
@@ -176,6 +183,7 @@ Hello, world!
 | [17_split](src/topic-05-functions/17_split/guessGame.c) | 숫자 맞히기를 함수로 나누기 |
 | [18_check](src/topic-05-functions/18_check/leapYear.c) | 답을 아는 값으로 확인하기. 고친 것은 [leapYearFixed.c](src/topic-05-functions/18_check/leapYearFixed.c) |
 | [19_mistakes](src/topic-05-functions/19_mistakes/callMistakes.c) | 자주 하는 실수 셋 |
+| [20_quiz](src/topic-05-functions/20_quiz/innerFirst.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 06. 포인터
 
@@ -198,6 +206,104 @@ Hello, world!
 | [15_array_address](src/topic-06-pointers/15_array_address/arrayAddress.c) | 배열의 이름과 칸의 주소 |
 | [16_battle](src/topic-06-pointers/16_battle/battle.c) | 모두 모으기: 몬스터와 싸우기 |
 | [17_mistakes](src/topic-06-pointers/17_mistakes/pointerMistakes.c) | 자주 하는 실수 셋 |
+| [18_quiz](src/topic-06-pointers/18_quiz/follow.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
+
+### 주제 07. 포인터와 배열, 문자열
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_first](src/topic-07-arrays-strings/01_first/firstCell.c) | 포인터로 배열의 첫 칸 가리키기 |
+| [02_next](src/topic-07-arrays-strings/02_next/nextCell.c) | `p++`와 `p--`로 옆 칸 가기. 주소가 얼마나 느는지는 [stepSize.c](src/topic-07-arrays-strings/02_next/stepSize.c) |
+| [03_offset](src/topic-07-arrays-strings/03_offset/offset.c) | `*(p + 2)`와 `p[2]`. 괄호를 뺀 것은 [parenthesis.c](src/topic-07-arrays-strings/03_offset/parenthesis.c) |
+| [04_walk](src/topic-07-arrays-strings/04_walk/bonus.c) | 포인터로 배열 돌기 |
+| [05_parameter](src/topic-07-arrays-strings/05_parameter/clear.c) | 함수가 첫 칸의 주소를 받기. 일부만 넘긴 것은 [clearPart.c](src/topic-07-arrays-strings/05_parameter/clearPart.c) |
+| [06_reverse](src/topic-07-arrays-strings/06_reverse/reverse.c) | 양 끝에서 뒤집기 |
+| [07_array_mistakes](src/topic-07-arrays-strings/07_array_mistakes/arrayPointerMistakes.c) | 자주 하는 실수 셋: 배열과 포인터 |
+| [08_string](src/topic-07-arrays-strings/08_string/name.c) | 문자열 만들고 출력하기 |
+| [09_end](src/topic-07-arrays-strings/09_end/cutWord.c) | `\0`에서 멈추기 |
+| [10_length](src/topic-07-arrays-strings/10_length/getLength.c) | 길이 재기. `strlen`과 `sizeof`를 견준 것은 [lengthAndSize.c](src/topic-07-arrays-strings/10_length/lengthAndSize.c) |
+| [11_walk](src/topic-07-arrays-strings/11_walk/countLetter.c) | 글자 세기. 대문자로 바꾸는 것은 [upper.c](src/topic-07-arrays-strings/11_walk/upper.c) |
+| [12_read](src/topic-07-arrays-strings/12_read/readName.c) | 낱말 읽기. 한 줄을 읽는 것은 [readLine.c](src/topic-07-arrays-strings/12_read/readLine.c). 나이 다음에 이름을 읽다가 엔터만 읽은 것은 [emptyName.c](src/topic-07-arrays-strings/12_read/emptyName.c), 고친 것은 [fullName.c](src/topic-07-arrays-strings/12_read/fullName.c) |
+| [13_compare](src/topic-07-arrays-strings/13_compare/compare.c) | `strcmp`로 견주기 |
+| [14_copy](src/topic-07-arrays-strings/14_copy/copy.c) | `strcpy`로 복사하기 |
+| [15_names](src/topic-07-arrays-strings/15_names/names.c) | 이름 여러 개 담기. 이름으로 찾는 것은 [findName.c](src/topic-07-arrays-strings/15_names/findName.c) |
+| [16_literal](src/topic-07-arrays-strings/16_literal/literal.c) | 고칠 수 없는 문자열. 강제로 끝납니다 |
+| [17_palindrome](src/topic-07-arrays-strings/17_palindrome/palindrome.c) | 거꾸로 읽어도 같은 낱말 |
+| [18_secret](src/topic-07-arrays-strings/18_secret/secret.c) | 모두 모으기: 비밀 편지 |
+| [19_string_mistakes](src/topic-07-arrays-strings/19_string_mistakes/stringMistakes.c) | 자주 하는 실수 셋: 문자열 |
+| [20_quiz](src/topic-07-arrays-strings/20_quiz/starFirst.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
+
+### 주제 08. 구조체
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_separate](src/topic-08-structs/01_separate/separate.c) | 묶지 않으면 변수가 몇 개나 필요한지 |
+| [02_define](src/topic-08-structs/02_define/monster.c) | 구조체 만들고 쓰기. 멤버의 이름을 적어 채운 것은 [named.c](src/topic-08-structs/02_define/named.c) |
+| [03_copy](src/topic-08-structs/03_copy/copyMonster.c) | `=`로 통째로 베끼기 |
+| [04_read](src/topic-08-structs/04_read/readHero.c) | 멤버에 입력받기 |
+| [05_array](src/topic-08-structs/05_array/party.c) | 구조체 배열. 루프로 세는 것은 [countAlive.c](src/topic-08-structs/05_array/countAlive.c), 입력받아 채우는 것은 [readTeam.c](src/topic-08-structs/05_array/readTeam.c) |
+| [06_function](src/topic-08-structs/06_function/printMonster.c) | 함수에 넘기기. 베낀 카드만 고친 것은 [hitCopy.c](src/topic-08-structs/06_function/hitCopy.c) |
+| [07_pointer](src/topic-08-structs/07_pointer/arrow.c) | `(*p).hp`와 `p->hp` |
+| [08_change](src/topic-08-structs/08_change/hit.c) | 주소를 넘겨 고치기 |
+| [09_walk](src/topic-08-structs/09_walk/healAll.c) | 포인터로 구조체 배열 돌기. 점과 화살표를 견준 것은 [dotArrow.c](src/topic-08-structs/09_walk/dotArrow.c), 함수에 넘기는 것은 [showAll.c](src/topic-08-structs/09_walk/showAll.c)와 [hitOne.c](src/topic-08-structs/09_walk/hitOne.c) |
+| [10_return](src/topic-08-structs/10_return/makeMonster.c) | 구조체를 돌려주는 함수 |
+| [11_struct_tag](src/topic-08-structs/11_struct_tag/point.c) | `typedef` 없이 쓴 코드 읽기 |
+| [12_nested](src/topic-08-structs/12_nested/student.c) | 구조체 속의 구조체 |
+| [13_size](src/topic-08-structs/13_size/size.c) | 구조체의 크기 |
+| [14_battle](src/topic-08-structs/14_battle/battle.c) | 모두 모으기: 몬스터와 싸우기, 다시 |
+| [15_mistakes](src/topic-08-structs/15_mistakes/structMistakes.c) | 자주 하는 실수 셋 |
+| [16_quiz](src/topic-08-structs/16_quiz/pickCard.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
+
+### 주제 09. 동적 메모리와 연결 리스트
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_fixed](src/topic-09-dynamic-memory/01_fixed/fixed.c) | 칸 수를 미리 정하면 남거나 모자란다 |
+| [02_malloc](src/topic-09-dynamic-memory/02_malloc/oneNumber.c) | `int` 하나를 빌리고 돌려주기 |
+| [03_array](src/topic-09-dynamic-memory/03_array/scores.c) | 입력받은 수만큼 배열 빌리기. `sizeof`를 빠뜨린 것은 [forgotSize.c](src/topic-09-dynamic-memory/03_array/forgotSize.c) |
+| [04_null](src/topic-09-dynamic-memory/04_null/tooBig.c) | 빌리지 못하면 `NULL` |
+| [05_lifetime](src/topic-09-dynamic-memory/05_lifetime/makeNumber.c) | 함수가 끝나도 남는 메모리 |
+| [06_leak](src/topic-09-dynamic-memory/06_leak/leak.c) | 메모리 누수. 새지 않게 고친 것은 [noLeak.c](src/topic-09-dynamic-memory/06_leak/noLeak.c) |
+| [07_grow](src/topic-09-dynamic-memory/07_grow/grow.c) | `realloc`으로 늘리기 |
+| [08_struct](src/topic-09-dynamic-memory/08_struct/newMonster.c) | 구조체 빌리기 |
+| [09_node](src/topic-09-dynamic-memory/09_node/twoNodes.c) | 노드 둘을 잇기 |
+| [10_walk](src/topic-09-dynamic-memory/10_walk/walk.c) | 연결 리스트 걷기 |
+| [11_front](src/topic-09-dynamic-memory/11_front/addFront.c) | 맨 앞에 넣기 |
+| [12_insert](src/topic-09-dynamic-memory/12_insert/insertAfter.c) | 사이에 넣기 |
+| [13_remove](src/topic-09-dynamic-memory/13_remove/removeNext.c) | 다음 노드 빼기. 맨 앞을 빼는 것은 [removeFront.c](src/topic-09-dynamic-memory/13_remove/removeFront.c) |
+| [14_free](src/topic-09-dynamic-memory/14_free/freeAll.c) | 모두 돌려주기 |
+| [15_playlist](src/topic-09-dynamic-memory/15_playlist/playlist.c) | 모두 모으기: 노래 목록. 제목으로 찾는 것은 [findSong.c](src/topic-09-dynamic-memory/15_playlist/findSong.c) |
+| [16_mistakes](src/topic-09-dynamic-memory/16_mistakes/listMistakes.c) | 자주 하는 실수. 잇는 순서를 바꾼 것은 [wrongOrder.c](src/topic-09-dynamic-memory/16_mistakes/wrongOrder.c) |
+| [17_quiz](src/topic-09-dynamic-memory/17_quiz/borrow.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
+
+### 실습 1. AI 에이전트 입문
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_fix](src/lab-01-ai-agent/01_fix/split.c) | 1원이 모자란 나누기. 에이전트에게 고쳐 달라고 한다 |
+| [02_explain](src/lab-01-ai-agent/02_explain/mystery.c) | 무엇을 하는 함수인지 설명해 달라고 한다 |
+| [03_add](src/lab-01-ai-agent/03_add/guess.c) | 숫자 맞히기 게임. 기능을 하나 더한다 |
+
+### 실습 3. AI 에이전트 제대로 쓰기
+
+| 예제 | 내용 |
+| --- | --- |
+| [01_limit](src/lab-03-agent-workflow/01_limit/firstTry.c) | 에이전트의 첫 답. 다섯 번째에 맞혀도 졌다고 나온다. 고친 것은 [guessLimit.c](src/lab-03-agent-workflow/01_limit/guessLimit.c) |
+| [02_test](src/lab-03-agent-workflow/02_test/testFail.c) | 경계를 확인하는 테스트. 고쳐서 모두 통과한 것은 [testLimit.c](src/lab-03-agent-workflow/02_test/testLimit.c) |
+
+### C 총정리
+
+| 예제 | 내용 |
+| --- | --- |
+| 01_expression | 출력 맞히기: 계산. [divide.c](src/review-c/01_expression/divide.c), [order.c](src/review-c/01_expression/order.c), [overwrite.c](src/review-c/01_expression/overwrite.c) |
+| 02_control | 출력 맞히기: 조건과 루프. [firstTrue.c](src/review-c/02_control/firstTrue.c), [lastValue.c](src/review-c/02_control/lastValue.c), [skipStop.c](src/review-c/02_control/skipStop.c) |
+| 03_type_array | 출력 맞히기: 타입과 배열. [letters.c](src/review-c/03_type_array/letters.c), [tenth.c](src/review-c/03_type_array/tenth.c), [index.c](src/review-c/03_type_array/index.c) |
+| 04_function | 출력 맞히기: 함수. [copy.c](src/review-c/04_function/copy.c), [twice.c](src/review-c/04_function/twice.c), [returnNow.c](src/review-c/04_function/returnNow.c) |
+| 05_pointer | 출력 맞히기: 포인터. [through.c](src/review-c/05_pointer/through.c), [repoint.c](src/review-c/05_pointer/repoint.c), [addTenTo.c](src/review-c/05_pointer/addTenTo.c) |
+| 06_string | 출력 맞히기: 배열과 문자열. [step.c](src/review-c/06_string/step.c), [cut.c](src/review-c/06_string/cut.c), [size.c](src/review-c/06_string/size.c) |
+| 07_struct | 출력 맞히기: 구조체. [copyCard.c](src/review-c/07_struct/copyCard.c), [arrow.c](src/review-c/07_struct/arrow.c) |
+| 08_memory | 출력 맞히기: 연결 리스트. [front.c](src/review-c/08_memory/front.c) |
+| [09_all](src/review-c/09_all/fridge.c) | 모두 모으기: 유통기한이 가까운 음식 |
 
 ## 과제는 여기서 하지 않습니다
 

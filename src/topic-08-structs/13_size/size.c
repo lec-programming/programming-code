@@ -1,12 +1,12 @@
 #include <stdio.h>
 
-struct Item {
+typedef struct {
     char grade;
     int price;
-};
+} Weapon;
 
 int main(void) {
-    struct Item sword = {'A', 300};
+    Weapon sword = {'A', 300};
 
     printf("%zu\n", sizeof(sword.grade));
     printf("%zu\n", sizeof(sword.price));

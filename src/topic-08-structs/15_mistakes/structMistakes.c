@@ -1,15 +1,15 @@
 #include <stdio.h>
 
-struct Monster {
+typedef struct {
     char name[8];
     int hp;
     int attack;
-};
+} Monster;
 
 int main(void) {
-    struct Monster party[2] = {{"slime", 5, 30}, {"bat", 12, 3}};
-    struct Monster boss = party[1];
-    struct Monster* p = &party[0];
+    Monster party[2] = {{"slime", 5, 30}, {"bat", 12, 3}};
+    Monster boss = party[1];
+    Monster* p = &party[0];
 
     printf("%d\n", party[0].hp);
     boss.hp = 50;

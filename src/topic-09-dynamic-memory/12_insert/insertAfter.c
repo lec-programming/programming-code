@@ -1,24 +1,24 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-struct Node {
+typedef struct Node {
     int value;
     struct Node* next;
-};
+} Node;
 
-void insertAfter(struct Node* prev, int value) {
-    struct Node* node = malloc(sizeof(struct Node));
+void insertAfter(Node* prev, int value) {
+    Node* node = malloc(sizeof(Node));
     node->value = value;
     node->next = prev->next;
     prev->next = node;
 }
 
 int main(void) {
-    struct Node last = {30, NULL};
-    struct Node first = {10, &last};
+    Node last = {30, NULL};
+    Node first = {10, &last};
 
     insertAfter(&first, 20);
-    for (struct Node* p = &first; p != NULL; p = p->next) {
+    for (Node* p = &first; p != NULL; p = p->next) {
         printf("%d\n", p->value);
     }
     free(first.next);

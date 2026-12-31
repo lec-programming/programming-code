@@ -1,12 +1,12 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-struct Food {
+typedef struct {
     char name[20];
     int days;
-};
+} Food;
 
-int isUrgent(struct Food* food) {
+int isUrgent(Food* food) {
     return food->days <= 3;
 }
 
@@ -15,7 +15,7 @@ int main(void) {
     printf("몇 개? ");
     scanf("%d", &count);
 
-    struct Food* foods = malloc(count * sizeof(struct Food));
+    Food* foods = malloc(count * sizeof(Food));
     if (foods == NULL) {
         return 1;
     }

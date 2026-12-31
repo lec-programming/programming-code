@@ -1,13 +1,13 @@
 #include <stdio.h>
 
-struct Monster {
+typedef struct {
     char name[8];
     int hp;
     int attack;
-};
+} Monster;
 
 int main(void) {
-    struct Monster party[3] = {
+    Monster party[3] = {
         {"slime", 30, 5}, {"bat", 0, 3}, {"wolf", 45, 9}
     };
 

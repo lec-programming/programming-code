@@ -1,12 +1,12 @@
 #include <stdio.h>
 
-struct Monster {
+typedef struct {
     char name[8];
     int hp;
     int attack;
-};
+} Monster;
 
-void attack(struct Monster* from, struct Monster* to) {
+void attack(Monster* from, Monster* to) {
     to->hp = to->hp - from->attack;
     if (to->hp < 0) {
         to->hp = 0;
@@ -14,8 +14,8 @@ void attack(struct Monster* from, struct Monster* to) {
 }
 
 int main(void) {
-    struct Monster hero = {"Mina", 30, 10};
-    struct Monster slime = {"slime", 25, 8};
+    Monster hero = {"Mina", 30, 10};
+    Monster slime = {"slime", 25, 8};
 
     while (hero.hp > 0 && slime.hp > 0) {
         attack(&hero, &slime);

@@ -1,16 +1,16 @@
 #include <stdio.h>
 
-struct Node {
+typedef struct Node {
     int value;
     struct Node* next;
-};
+} Node;
 
 int main(void) {
-    struct Node b = {2, NULL};
-    struct Node a = {1, &b};
-    struct Node x = {9, a.next};
+    Node b = {2, NULL};
+    Node a = {1, &b};
+    Node x = {9, a.next};
     a.next = &x;
-    for (struct Node* p = &a; p != NULL; p = p->next) {
+    for (Node* p = &a; p != NULL; p = p->next) {
         printf("%d ", p->value);
     }
     printf("\n");

@@ -1,13 +1,13 @@
 #include <stdio.h>
 
-struct Monster {
+typedef struct {
     char name[8];
     int hp;
     int attack;
-};
+} Monster;
 
 int main(void) {
-    struct Monster slime = {"slime", 30, 5};
+    Monster slime = {"slime", 30, 5};
 
     printf("%s %d\n", slime.name, slime.hp);
     slime.hp = slime.hp - 8;

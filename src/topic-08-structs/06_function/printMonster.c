@@ -1,18 +1,18 @@
 #include <stdio.h>
 
-struct Monster {
+typedef struct {
     char name[8];
     int hp;
     int attack;
-};
+} Monster;
 
-void printMonster(struct Monster target) {
+void printMonster(Monster target) {
     printf("%s %d\n", target.name, target.hp);
 }
 
 int main(void) {
-    struct Monster slime = {"slime", 30, 5};
-    struct Monster bat = {"bat", 12, 3};
+    Monster slime = {"slime", 30, 5};
+    Monster bat = {"bat", 12, 3};
 
     printMonster(slime);
     printMonster(bat);

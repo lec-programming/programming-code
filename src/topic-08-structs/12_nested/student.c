@@ -1,17 +1,17 @@
 #include <stdio.h>
 
-struct Date {
+typedef struct {
     int month;
     int day;
-};
+} Date;
 
-struct Student {
+typedef struct {
     char name[8];
-    struct Date birthday;
-};
+    Date birthday;
+} Student;
 
 int main(void) {
-    struct Student mina = {"Mina", {3, 14}};
+    Student mina = {"Mina", {3, 14}};
 
     mina.birthday.day = 15;
     printf("%s\n", mina.name);

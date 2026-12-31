@@ -1,26 +1,26 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-struct Node {
+typedef struct Node {
     int value;
     struct Node* next;
-};
+} Node;
 
-struct Node* addFront(struct Node* head, int value) {
-    struct Node* node = malloc(sizeof(struct Node));
+Node* addFront(Node* head, int value) {
+    Node* node = malloc(sizeof(Node));
     node->value = value;
     node->next = head;
     return node;
 }
 
-void removeNext(struct Node* prev) {
-    struct Node* old = prev->next;
+void removeNext(Node* prev) {
+    Node* old = prev->next;
     prev->next = old->next;
     free(old);
 }
 
 int main(void) {
-    struct Node* head = addFront(NULL, 30);
+    Node* head = addFront(NULL, 30);
     head = addFront(head, 20);
     head = addFront(head, 10);
 

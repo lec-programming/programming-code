@@ -1,13 +1,13 @@
 #include <stdio.h>
 
-struct Point {
+typedef struct {
     int x;
     int y;
-};
+} Point;
 
 int main(void) {
-    struct Point a = {1, 2};
-    struct Point b = a;
+    Point a = {1, 2};
+    Point b = a;
     b.x = 9;
     printf("%d %d\n", a.x, b.x);
     return 0;

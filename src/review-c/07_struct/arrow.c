@@ -1,15 +1,17 @@
 #include <stdio.h>
 
-struct Monster {
+typedef struct {
+    char name[8];
     int hp;
-};
+    int attack;
+} Monster;
 
-void hit(struct Monster* m) {
+void hit(Monster* m) {
     m->hp = m->hp - 30;
 }
 
 int main(void) {
-    struct Monster slime = {100};
+    Monster slime = {"slime", 100, 5};
     hit(&slime);
     printf("%d\n", slime.hp);
     return 0;

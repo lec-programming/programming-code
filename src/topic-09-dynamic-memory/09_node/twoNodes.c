@@ -1,13 +1,13 @@
 #include <stdio.h>
 
-struct Node {
+typedef struct Node {
     int value;
     struct Node* next;
-};
+} Node;
 
 int main(void) {
-    struct Node second = {20, NULL};
-    struct Node first = {10, &second};
+    Node second = {20, NULL};
+    Node first = {10, &second};
 
     printf("%d\n", first.value);
     printf("%d\n", first.next->value);

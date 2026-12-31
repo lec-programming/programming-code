@@ -246,7 +246,7 @@ Hello, world!
 | [08_change](src/topic-08-structs/08_change/hit.c) | 주소를 넘겨 고치기 |
 | [09_walk](src/topic-08-structs/09_walk/healAll.c) | 포인터로 구조체 배열 돌기. 점과 화살표를 견준 것은 [dotArrow.c](src/topic-08-structs/09_walk/dotArrow.c) |
 | [10_return](src/topic-08-structs/10_return/makeMonster.c) | 구조체를 돌려주는 함수 |
-| [11_typedef](src/topic-08-structs/11_typedef/point.c) | `typedef`로 짧은 이름 붙이기 |
+| [11_struct_tag](src/topic-08-structs/11_struct_tag/point.c) | `typedef` 없이 쓴 코드 읽기 |
 | [12_nested](src/topic-08-structs/12_nested/student.c) | 구조체 속의 구조체 |
 | [13_size](src/topic-08-structs/13_size/size.c) | 구조체의 크기 |
 | [14_battle](src/topic-08-structs/14_battle/battle.c) | 모두 모으기: 몬스터와 싸우기, 다시 |

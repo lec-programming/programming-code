@@ -1,14 +1,14 @@
 #include <stdio.h>
 
-struct Monster {
+typedef struct {
     char name[8];
     int hp;
     int attack;
-};
+} Monster;
 
 int main(void) {
-    struct Monster first = {"slime", 30, 5};
-    struct Monster second = first;
+    Monster first = {"slime", 30, 5};
+    Monster second = first;
 
     second.hp = 50;
     second.name[0] = 'S';

@@ -1,12 +1,12 @@
 #include <stdio.h>
 
-struct Item {
+typedef struct {
     int price;
     int count;
-};
+} Item;
 
 int main(void) {
-    struct Item cart[3] = {{100, 2}, {300, 1}, {50, 4}};
+    Item cart[3] = {{100, 2}, {300, 1}, {50, 4}};
     int total = 0;
     for (int i = 0; i < 3; i++) {
         total = total + cart[i].count;

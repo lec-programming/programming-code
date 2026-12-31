@@ -1,15 +1,15 @@
 #include <stdio.h>
 
-struct Node {
+typedef struct Node {
     int value;
     struct Node* next;
-};
+} Node;
 
 int main(void) {
-    struct Node a = {1, NULL};
-    struct Node b = {2, &a};
-    struct Node c = {3, &b};
-    for (struct Node* p = &c; p != NULL; p = p->next) {
+    Node a = {1, NULL};
+    Node b = {2, &a};
+    Node c = {3, &b};
+    for (Node* p = &c; p != NULL; p = p->next) {
         printf("%d ", p->value);
     }
     printf("\n");

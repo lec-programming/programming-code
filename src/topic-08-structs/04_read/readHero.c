@@ -1,12 +1,12 @@
 #include <stdio.h>
 
-struct Hero {
+typedef struct {
     char name[8];
     int hp;
-};
+} Hero;
 
 int main(void) {
-    struct Hero hero = {"", 0};
+    Hero hero = {"", 0};
 
     printf("이름과 체력: ");
     scanf("%7s %d", hero.name, &hero.hp);

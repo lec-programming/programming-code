@@ -223,14 +223,15 @@ Hello, world!
 | [09_end](src/topic-07-arrays-strings/09_end/cutWord.c) | `\0`에서 멈추기 |
 | [10_length](src/topic-07-arrays-strings/10_length/getLength.c) | 길이 재기. `strlen`과 `sizeof`를 견준 것은 [lengthAndSize.c](src/topic-07-arrays-strings/10_length/lengthAndSize.c) |
 | [11_walk](src/topic-07-arrays-strings/11_walk/countLetter.c) | 글자 세기. 대문자로 바꾸는 것은 [upper.c](src/topic-07-arrays-strings/11_walk/upper.c) |
-| [12_read](src/topic-07-arrays-strings/12_read/readName.c) | 낱말 읽기. 한 줄을 읽는 것은 [readLine.c](src/topic-07-arrays-strings/12_read/readLine.c) |
+| [12_read](src/topic-07-arrays-strings/12_read/readName.c) | 낱말 읽기. 한 줄을 읽는 것은 [readLine.c](src/topic-07-arrays-strings/12_read/readLine.c). 나이 다음에 이름을 읽다가 엔터만 읽은 것은 [emptyName.c](src/topic-07-arrays-strings/12_read/emptyName.c), 고친 것은 [fullName.c](src/topic-07-arrays-strings/12_read/fullName.c) |
 | [13_compare](src/topic-07-arrays-strings/13_compare/compare.c) | `strcmp`로 견주기 |
 | [14_copy](src/topic-07-arrays-strings/14_copy/copy.c) | `strcpy`로 복사하기 |
-| [15_literal](src/topic-07-arrays-strings/15_literal/literal.c) | 고칠 수 없는 문자열. 강제로 끝납니다 |
-| [16_palindrome](src/topic-07-arrays-strings/16_palindrome/palindrome.c) | 거꾸로 읽어도 같은 낱말 |
-| [17_secret](src/topic-07-arrays-strings/17_secret/secret.c) | 모두 모으기: 비밀 편지 |
-| [18_string_mistakes](src/topic-07-arrays-strings/18_string_mistakes/stringMistakes.c) | 자주 하는 실수 셋: 문자열 |
-| [19_quiz](src/topic-07-arrays-strings/19_quiz/starFirst.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
+| [15_names](src/topic-07-arrays-strings/15_names/names.c) | 이름 여러 개 담기. 이름으로 찾는 것은 [findName.c](src/topic-07-arrays-strings/15_names/findName.c) |
+| [16_literal](src/topic-07-arrays-strings/16_literal/literal.c) | 고칠 수 없는 문자열. 강제로 끝납니다 |
+| [17_palindrome](src/topic-07-arrays-strings/17_palindrome/palindrome.c) | 거꾸로 읽어도 같은 낱말 |
+| [18_secret](src/topic-07-arrays-strings/18_secret/secret.c) | 모두 모으기: 비밀 편지 |
+| [19_string_mistakes](src/topic-07-arrays-strings/19_string_mistakes/stringMistakes.c) | 자주 하는 실수 셋: 문자열 |
+| [20_quiz](src/topic-07-arrays-strings/20_quiz/starFirst.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
 ### 주제 08. 구조체
 
@@ -240,11 +241,11 @@ Hello, world!
 | [02_define](src/topic-08-structs/02_define/monster.c) | 구조체 만들고 쓰기. 멤버의 이름을 적어 채운 것은 [named.c](src/topic-08-structs/02_define/named.c) |
 | [03_copy](src/topic-08-structs/03_copy/copyMonster.c) | `=`로 통째로 베끼기 |
 | [04_read](src/topic-08-structs/04_read/readHero.c) | 멤버에 입력받기 |
-| [05_array](src/topic-08-structs/05_array/party.c) | 구조체 배열. 루프로 세는 것은 [countAlive.c](src/topic-08-structs/05_array/countAlive.c) |
+| [05_array](src/topic-08-structs/05_array/party.c) | 구조체 배열. 루프로 세는 것은 [countAlive.c](src/topic-08-structs/05_array/countAlive.c), 입력받아 채우는 것은 [readParty.c](src/topic-08-structs/05_array/readParty.c) |
 | [06_function](src/topic-08-structs/06_function/printMonster.c) | 함수에 넘기기. 베낀 카드만 고친 것은 [hitCopy.c](src/topic-08-structs/06_function/hitCopy.c) |
 | [07_pointer](src/topic-08-structs/07_pointer/arrow.c) | `(*p).hp`와 `p->hp` |
 | [08_change](src/topic-08-structs/08_change/hit.c) | 주소를 넘겨 고치기 |
-| [09_walk](src/topic-08-structs/09_walk/healAll.c) | 포인터로 구조체 배열 돌기. 점과 화살표를 견준 것은 [dotArrow.c](src/topic-08-structs/09_walk/dotArrow.c) |
+| [09_walk](src/topic-08-structs/09_walk/healAll.c) | 포인터로 구조체 배열 돌기. 점과 화살표를 견준 것은 [dotArrow.c](src/topic-08-structs/09_walk/dotArrow.c), 함수에 넘기는 것은 [showAll.c](src/topic-08-structs/09_walk/showAll.c)와 [hitOne.c](src/topic-08-structs/09_walk/hitOne.c) |
 | [10_return](src/topic-08-structs/10_return/makeMonster.c) | 구조체를 돌려주는 함수 |
 | [11_struct_tag](src/topic-08-structs/11_struct_tag/point.c) | `typedef` 없이 쓴 코드 읽기 |
 | [12_nested](src/topic-08-structs/12_nested/student.c) | 구조체 속의 구조체 |
@@ -259,7 +260,7 @@ Hello, world!
 | --- | --- |
 | [01_fixed](src/topic-09-dynamic-memory/01_fixed/fixed.c) | 칸 수를 미리 정하면 남거나 모자란다 |
 | [02_malloc](src/topic-09-dynamic-memory/02_malloc/oneNumber.c) | `int` 하나를 빌리고 돌려주기 |
-| [03_array](src/topic-09-dynamic-memory/03_array/scores.c) | 입력받은 수만큼 배열 빌리기 |
+| [03_array](src/topic-09-dynamic-memory/03_array/scores.c) | 입력받은 수만큼 배열 빌리기. `sizeof`를 빠뜨린 것은 [forgotSize.c](src/topic-09-dynamic-memory/03_array/forgotSize.c) |
 | [04_null](src/topic-09-dynamic-memory/04_null/tooBig.c) | 빌리지 못하면 `NULL` |
 | [05_lifetime](src/topic-09-dynamic-memory/05_lifetime/makeNumber.c) | 함수가 끝나도 남는 메모리 |
 | [06_leak](src/topic-09-dynamic-memory/06_leak/leak.c) | 메모리 누수. 새지 않게 고친 것은 [noLeak.c](src/topic-09-dynamic-memory/06_leak/noLeak.c) |
@@ -269,9 +270,9 @@ Hello, world!
 | [10_walk](src/topic-09-dynamic-memory/10_walk/walk.c) | 연결 리스트 걷기 |
 | [11_front](src/topic-09-dynamic-memory/11_front/addFront.c) | 맨 앞에 넣기 |
 | [12_insert](src/topic-09-dynamic-memory/12_insert/insertAfter.c) | 사이에 넣기 |
-| [13_remove](src/topic-09-dynamic-memory/13_remove/removeNext.c) | 빼기 |
+| [13_remove](src/topic-09-dynamic-memory/13_remove/removeNext.c) | 다음 노드 빼기. 맨 앞을 빼는 것은 [removeFront.c](src/topic-09-dynamic-memory/13_remove/removeFront.c) |
 | [14_free](src/topic-09-dynamic-memory/14_free/freeAll.c) | 모두 돌려주기 |
-| [15_playlist](src/topic-09-dynamic-memory/15_playlist/playlist.c) | 모두 모으기: 노래 목록 |
+| [15_playlist](src/topic-09-dynamic-memory/15_playlist/playlist.c) | 모두 모으기: 노래 목록. 제목으로 찾는 것은 [findSong.c](src/topic-09-dynamic-memory/15_playlist/findSong.c) |
 | [16_mistakes](src/topic-09-dynamic-memory/16_mistakes/listMistakes.c) | 자주 하는 실수. 잇는 순서를 바꾼 것은 [wrongOrder.c](src/topic-09-dynamic-memory/16_mistakes/wrongOrder.c) |
 | [17_quiz](src/topic-09-dynamic-memory/17_quiz/borrow.c) | 확인 문제 다섯. 무엇이 나올지 먼저 맞혀 본다 |
 
